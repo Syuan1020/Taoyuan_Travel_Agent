@@ -1,0 +1,8 @@
+{
+    "calendar": "https://travel.tycg.gov.tw/open-api/zh-tw/Event/Calendar?year=2026&page=1",
+    "attraction": "https://travel.tycg.gov.tw/open-api/zh-tw/Travel/Attraction?regions=&category=&page=1",
+    "consume": "https://travel.tycg.gov.tw/open-api/zh-tw/Shop/Consume?page=1&regions=&category=",
+    "news": "https://travel.tycg.gov.tw/open-api/zh-tw/Event/News?category=&page=1",
+    "accommodation": "https://travel.tycg.gov.tw/open-api/zh-tw/Shop/Accommodation?page=1&regions=&category=&certification=",
+    "album": "https://travel.tycg.gov.tw/open-api/zh-tw/Media/Album?page=1"
+}
